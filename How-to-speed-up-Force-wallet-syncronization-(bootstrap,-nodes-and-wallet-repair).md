@@ -32,7 +32,7 @@ The directory is hidden in your User folder. Go to:
 To import the bootstrap file, simply start the Force wallet. When the wallet appears, you should see the text “Importing blocks...” in the lower left corner of the wallet. This process should take about 20 minutes, and after this, the client will begin to download the most recent blocks that were not in the bootstrap.dat file.
 
 # Nodes update
-You could update your **Force.conf** in the Force folder by editing it and adding [[these nodes list]](www.explorer.forcecoin.io).
+You could update your **Force.conf** in the Force folder by editing it and adding [[these nodes list]](http://www.explorer.forcecoin.io).
 Restart the wallet after editing it.
 
 # Repair wallet balance
