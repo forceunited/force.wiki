@@ -36,9 +36,9 @@ You could update your **Force.conf** in the Force folder by editing it and addin
 
 `addnode=IP
 
-sddnode=IP2
+addnode=IP2
 
-addnode...`.
+addnode...`
 
 Restart the wallet after editing it.
 
