@@ -33,9 +33,13 @@ To import the bootstrap file, simply start the Force wallet. When the wallet app
 
 # Nodes update
 You could update your **Force.conf** in the Force folder by editing it and adding at the bottom of the file [[this nodes list (addnode)]](https://explorer.forcenetwork.io/network) using the format
-`addnode=IP`
-`addnode=IP2`
-`addnode...`.
+
+`addnode=IP
+
+sddnode=IP2
+
+addnode...`.
+
 Restart the wallet after editing it.
 
 # Repair wallet balance
