@@ -1,4 +1,4 @@
-![](http://images2.imagebam.com/d1/ed/a0/bc9779725094453.png) 
+![](https://explorer.forcenetwork.io/images/logo.png) 
 
 The Force wallet will normally download the blockchain from the network by syncing with the other clients. The first time that Force is run, full synchronization could take much time. Fortunately, this process can be speeded up substantially by use of these simple methods.
 
