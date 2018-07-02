@@ -7,10 +7,10 @@ The Force wallet will normally download the blockchain from the network by synci
 ## Download the bootstrap file
 The blockchain bootstrap file can be downloaded from the official [[Force Explorer]](https://explorer.forcenetwork.io/) (**Latest Blockchain** link in the right bottom corner of the page).
 
-Then extract the file.
+Then extract the file and rename it **bootstrap.dat**.
 
 ## Copy the bootstrap file to the Force data directory
-Before downloading the **bootstrap.dat** file, you will need to copy it to the correct location on your computer. If you have never used the Force software before, please start it once and then exit to create the required data directories. If the data directories already exist, please ensure that the Force software is not running.
+Before downloading the **bootstrap** file, you will need to copy it to the correct location on your computer. If you have never used the Force software before, please start it once and then exit to create the required data directories. If the data directories already exist, please ensure that the Force software is not running.
 
 **Place the bootstrap.dat file into the Force data folder. The location of this folder depends upon your platform.**
 
